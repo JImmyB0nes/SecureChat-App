@@ -6,6 +6,7 @@
 [![Downloads](https://img.shields.io/github/downloads/JImmyB0nes/SecureChat-App/total?style=for-the-badge&label=downloads&color=2ea043)](https://github.com/JImmyB0nes/SecureChat-App/releases)
 [![End-to-End](https://img.shields.io/badge/End--to--End--Encrypted-1a7f37?style=for-the-badge&logo=protonmail&logoColor=white)](#protection)
 [![Last release](https://img.shields.io/github/release-date/JImmyB0nes/SecureChat-App?style=for-the-badge&label=last%20release)](https://github.com/JImmyB0nes/SecureChat-App/releases/latest)
+[![README views](https://komarev.com/ghpvc/?username=JImmyB0nes&repo=SecureChat-App&label=README%20views&color=007ec6&style=for-the-badge)](https://github.com/JImmyB0nes/SecureChat-App)
 [![Platforms](https://img.shields.io/badge/Windows·Linux·Android-0d1117?style=for-the-badge)](#downloads)
 
 # Enigma 3
