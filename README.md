@@ -1,65 +1,48 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JImmyB0nes/SecureChat-App/main/docs/brand/banner-narrow-dark.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/JImmyB0nes/SecureChat-App/main/docs/brand/banner-narrow-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JImmyB0nes/SecureChat-App/main/docs/brand/banner-dark.svg">
+    <img src="https://raw.githubusercontent.com/JImmyB0nes/SecureChat-App/main/docs/brand/banner-light.svg" alt="Enigma 3. End-to-end encrypted messages, calls and rooms on your own SecureChat server." width="100%">
+  </picture>
+</p>
 
-<img src="docs/logo.png" alt="Enigma 3" width="300" />
+<p align="center">
+  <a href="https://github.com/JImmyB0nes/SecureChat-App/releases/latest"><img src="https://img.shields.io/github/v/release/JImmyB0nes/SecureChat-App?style=flat-square&labelColor=2b2e36&color=ff6a33&label=release" alt="Latest release"></a>
+  <a href="https://github.com/JImmyB0nes/SecureChat-App/releases"><img src="https://img.shields.io/github/downloads/JImmyB0nes/SecureChat-App/total?style=flat-square&labelColor=2b2e36&color=ff6a33&label=downloads" alt="Release downloads"></a>
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20Android-ff6a33?style=flat-square&labelColor=2b2e36" alt="platform: Windows | Linux | Android">
+  <img src="https://komarev.com/ghpvc/?username=JImmyB0nes&repo=SecureChat-App&label=views&color=ff6a33&style=flat-square" alt="README views">
+</p>
 
-[![Version](https://img.shields.io/github/v/release/JImmyB0nes/SecureChat-App?style=for-the-badge&label=Enigma%203&color=1f6feb)](https://github.com/JImmyB0nes/SecureChat-App/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/JImmyB0nes/SecureChat-App/total?style=for-the-badge&label=downloads&color=2ea043)](https://github.com/JImmyB0nes/SecureChat-App/releases)
-[![End-to-End](https://img.shields.io/badge/End--to--End--Encrypted-1a7f37?style=for-the-badge&logo=protonmail&logoColor=white)](#protection)
-[![Last release](https://img.shields.io/github/release-date/JImmyB0nes/SecureChat-App?style=for-the-badge&label=last%20release)](https://github.com/JImmyB0nes/SecureChat-App/releases/latest)
-[![README views](https://komarev.com/ghpvc/?username=JImmyB0nes&repo=SecureChat-App&label=README%20views&color=007ec6&style=for-the-badge)](https://github.com/JImmyB0nes/SecureChat-App)
-[![Platforms](https://img.shields.io/badge/Windows·Linux·Android-0d1117?style=for-the-badge)](#downloads)
+<p align="center">
+  <a href="#downloads">Downloads</a> ·
+  <a href="#get-started-in-three-steps">Get started</a> ·
+  <a href="#what-the-app-protects">Protection</a> ·
+  <a href="#verifying-integrity">Integrity</a> ·
+  <a href="#iphone-and-the-web-app">iPhone</a> ·
+  <a href="#common-cases">Help</a> ·
+  <a href="#contact">Contact</a>
+</p>
 
-# Enigma 3
+<p align="center">
+  <a href="https://github.com/JImmyB0nes/SecureChat-App/releases/latest"><strong>Download the latest release</strong></a>
+</p>
 
-**Your messages. Your server. No one else.**
-
-The client for a self-hosted SecureChat deployment: end-to-end encrypted
-messages, calls and shared rooms — on your own hardware, not at a corporation.
-
-<br/>
-
-[**⬇ DOWNLOAD NOW**](https://github.com/JImmyB0nes/SecureChat-App/releases/latest)  [**🔐 Checksums**](https://github.com/JImmyB0nes/SecureChat-App/releases/latest)  [**📖 What's new**](https://github.com/JImmyB0nes/SecureChat-App/releases)
-
-<br/>
-
-[![Windows](https://img.shields.io/badge/🪟_Windows_10/11-0078D4?style=flat-square)](#downloads)
-[![Linux x64](https://img.shields.io/badge/🐧_Linux_x86__64-E95420?style=flat-square)](#downloads)
-[![Linux arm64](https://img.shields.io/badge/🐧_Linux_arm64-77216F?style=flat-square)](#downloads)
-[![Android](https://img.shields.io/badge/🤖_Android_7+-3DDC84?style=flat-square)](#downloads)
-[![iPhone](https://img.shields.io/badge/🍎_iPhone·Web--App-333333?style=flat-square)](#iphone)
-
-</div>
-
----
-
-<details>
-<summary><b>📑 Contents</b> — click to expand</summary>
-
-- [📦 Downloads](#downloads)
-- [⚡ Get started in three steps](#get-started)
-- [🛡️ What the app protects](#protection)
-- [🔍 Verifying integrity](#integrity)
-- [📱 iPhone and the web app](#iphone)
-- [❓ Common cases](#cases)
-- [💬 Contact](#contact)
-
-</details>
-
----
+Enigma 3 is the client for a self-hosted SecureChat deployment: end-to-end encrypted messages, calls and shared rooms on your own hardware.
 
 <a id="downloads"></a>
 
-## 📦 Downloads
+## Downloads
 
 Everything lives in the [latest release](https://github.com/JImmyB0nes/SecureChat-App/releases/latest). One click on your platform takes you to the file.
 
 | Platform | File | Getting it running |
 | :--- | :--- | :--- |
-| 🪟 **Windows 10/11** (x64) | [`Enigma-3-Setup-<Version>.exe`](https://github.com/JImmyB0nes/SecureChat-App/releases/latest) | Run it. Replaces earlier versions, keeps all data. |
-| 🐧 **Linux x86_64** | [`Enigma-3-<Version>-x86_64.AppImage`](https://github.com/JImmyB0nes/SecureChat-App/releases/latest) | `chmod +x` — then double-click. |
-| 🐧 **Linux arm64** | [`Enigma-3-<Version>-arm64.AppImage`](https://github.com/JImmyB0nes/SecureChat-App/releases/latest) | `chmod +x` — then double-click. |
-| 🤖 **Android 7+** | [`Enigma-3-<Version>.apk`](https://github.com/JImmyB0nes/SecureChat-App/releases/latest) | Signed release APK (`CN=Enigma 3`). |
-| 🍎 **iPhone / iPad** | — | Through the web app of your server, no store distribution. |
+| **Windows 10/11** (x64) | [`Enigma-3-Setup-<Version>.exe`](https://github.com/JImmyB0nes/SecureChat-App/releases/latest) | Run it. Replaces earlier versions, keeps all data. |
+| **Linux x86_64** | [`Enigma-3-<Version>-x86_64.AppImage`](https://github.com/JImmyB0nes/SecureChat-App/releases/latest) | `chmod +x` — then double-click. |
+| **Linux arm64** | [`Enigma-3-<Version>-arm64.AppImage`](https://github.com/JImmyB0nes/SecureChat-App/releases/latest) | `chmod +x` — then double-click. |
+| **Android 7+** | [`Enigma-3-<Version>.apk`](https://github.com/JImmyB0nes/SecureChat-App/releases/latest) | Signed release APK (`CN=Enigma 3`). |
+| **iPhone / iPad** | — | Through the web app of your server, no store distribution. |
 
 **Always included:** `SHA256SUMS-<Version>.txt`, `update-manifest.json` and
 `update-manifest.json.sig` — see [Verifying integrity](#integrity).
@@ -81,7 +64,7 @@ self-hosted server address as an equal entry point.
 
 <a id="get-started"></a>
 
-## ⚡ Get started in three steps
+## Get started in three steps
 
 <table>
 <tr>
@@ -115,29 +98,29 @@ encrypted on your device.
 
 <a id="protection"></a>
 
-## 🛡️ What the app protects
+## What the app protects
 
 <table>
 <tr>
 <td width="50%">
 
-### 🔒 End-to-end
+### End-to-end
 Your device encrypts the message before it leaves the house.
 The server relays and stores what it cannot read.
 
-### 🔁 Forward secrecy
+### Forward secrecy
 Every message has its own key. A lost key does not expose
 your past.
 
 </td>
 <td width="50%">
 
-### 📱 Device lock
+### Device lock
 Biometrics or an 8-digit PIN seal the keys in a local vault
 (Argon2id with the device secret as pepper). Android uses the
 keystore, Windows DPAPI.
 
-### ⏳ Self-deletion
+### Self-deletion
 You decide how long your messages stay —
 on the server and on every device.
 
@@ -152,7 +135,7 @@ Updates come exclusively from this repository.
 
 <a id="integrity"></a>
 
-## 🔍 Verifying integrity
+## Verifying integrity
 
 ```sh
 sha256sum -c SHA256SUMS-<Version>.txt
@@ -188,7 +171,7 @@ If it differs, do not install the file and open an issue, as described in
 
 <a id="iphone"></a>
 
-## 📱 iPhone and the web app
+## iPhone and the web app
 
 No iOS app is distributed through the App Store. Instead:
 
@@ -204,7 +187,7 @@ notifications are subject to the limits of iOS.
 
 <a id="cases"></a>
 
-## ❓ Common cases
+## Common cases
 
 <details>
 <summary><b>Windows says "Windows protected your PC"</b></summary>
@@ -244,10 +227,16 @@ next time.
 
 <a id="contact"></a>
 
-## 💬 Contact
+## Contact
 
 | Topic | Route |
 | :--- | :--- |
 | Questions and bugs | [**GitHub Issues**](https://github.com/JImmyB0nes/SecureChat-App/issues) |
 | Security issues | [**Open an issue**](https://github.com/JImmyB0nes/SecureChat-App/issues), see [SECURITY.md](SECURITY.md) |
 | Releases and changelog | [Latest release](https://github.com/JImmyB0nes/SecureChat-App/releases) |
+
+---
+
+<p align="center">
+  <sub><a href="https://jimmybones.de">jimmybones.de</a> · <a href="https://github.com/JImmyB0nes">More projects by JImmyB0nes</a></sub>
+</p>
